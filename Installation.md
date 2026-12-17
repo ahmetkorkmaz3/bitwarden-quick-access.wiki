@@ -10,8 +10,7 @@
 ## Install with Homebrew
 
 ```
-brew tap ahmetkorkmaz3/quickvault https://github.com/ahmetkorkmaz3/bitwarden-quick-access
-brew install --cask quickvault
+brew install --cask ahmetkorkmaz3/tap/quickvault
 ```
 
 ## Open the app the first time
