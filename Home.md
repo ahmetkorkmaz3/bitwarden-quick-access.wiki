@@ -3,6 +3,8 @@
 QuickVault is a Quick Access app for Bitwarden vaults on macOS.
 Press a global shortcut, find an item, then fill it into the front app or copy it.
 
+![QuickVault demo](https://raw.githubusercontent.com/ahmetkorkmaz3/bitwarden-quick-access/main/docs/media/quickvault-demo.gif)
+
 QuickVault is not affiliated with or endorsed by Bitwarden, Inc.
 
 ## Start here
